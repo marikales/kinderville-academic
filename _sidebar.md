@@ -11,6 +11,9 @@
   - **Адаптационные отчёты · Модуль I**
     - [Таблица: слова педагогов по детям](https://docs.google.com/spreadsheets/d/14Nt21ZFOk0-T9DpZqjPnBn_yEe0jgfqIfGxGBMIbsqU)
     - [Разосланные семьям (PDF)](https://drive.google.com/drive/folders/1NqA-cxU7UZcGGYDPFT9LH_F-r4TWje-I)
+  - **VEGA II · Полугодие**
+    - [Таблица: расшифровки голосовых по детям](https://docs.google.com/spreadsheets/d/1abm8MeRATu-KExTZS1nTSq5sL_lSyG_pZ1yNGWVuCm4)
+    - [График контрольных 4–11 декабря](https://docs.google.com/spreadsheets/d/1OxtIgEkYqPvRMDNIuBfvA3f9LBf5_VrYBWawqzzKlYA)
 - **Сад · Раваи · Preschool – Year 1**
   - [Расписание сада](kindergarten/schedule/ ':ignore')
     - [По группам](kindergarten/schedule/groups.html ':ignore')
